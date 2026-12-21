@@ -1,0 +1,6 @@
+question,answer,source,date_checked
+Where is our data processed and stored?,In the in-country region if selected by an administrator; otherwise in the provider's default region abroad,"Provider terms PT-2026-09, section 3",1 Dec 2026
+Is our data used to train anything?,"No, not for business customers","PT-2026-09, section 6",1 Dec 2026
+Can we delete it?,Yes. Stored prompts and outputs are deleted within 30 days of a request. Abuse-monitoring logs are kept 30 days,"PT-2026-09, section 5",1 Dec 2026
+What is banned?,"Illegal content, attempts to bypass safety controls, and automated final decisions in credit or legal matters without human review","PT-2026-09, section 8",1 Dec 2026
+Does anything rule out our country or industry?,No restriction on freight or customs work. The newest model version is not yet available in the in-country region,"PT-2026-09, section 10 and region catalogue",1 Dec 2026

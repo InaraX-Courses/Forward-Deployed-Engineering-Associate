@@ -1,0 +1,8 @@
+item,value,unit,note
+demurrage_fee_per_day,45,USD,after 5 free days at the port
+rule_who_pays_demurrage,"CFS pays when its own declaration was rejected for HS code, value or weight; the client pays otherwise",text,Finance
+shipments_per_month,900,shipments,from ClearTrack
+scale_factor_sample_to_month,7.5,ratio,900 divided by the 120 sampled
+clerk_cost_per_hour,10,USD,HR rate
+average_margin_on_a_shipment_fee,0.3,fraction,Finance
+finance_rule,Freed clerk time counts as cash only if the hours are moved to paid work,text,"Hina, Finance Manager"

@@ -1,0 +1,31 @@
+case_id,packing_list_weight_text,labeller_A_weight_kg,labeller_B_weight_kg,agree
+C01,"Gross weight 1,074 kg / Net weight 1,024 kg",1074,1074,Y
+C02,"Gross weight 2,307 kg / Net weight 2,218 kg",2307,2307,Y
+C03,"Total weight 5,139 lb",2331,5139,N
+C04,Gross weight 561 kg / Net weight 449 kg,561,561,Y
+C05,"Gross weight 2,131 kg / Net weight 1,994 kg",2131,1994,N
+C06,"Gross weight 1,216 kg",1216,1216,Y
+C07,Gross weight 738 kg,738,738,Y
+C08,Gross weight 510 kg / Net weight 427 kg,510,510,Y
+C09,"Gross weight 1,823 kg / Net weight 1,742 kg",1823,1823,Y
+C10,"Gross weight 1,837 kg",1837,1837,Y
+C11,"Gross weight 1,782 kg / Net weight 1,716 kg",1782,1782,Y
+C12,Gross weight 614 kg / Net weight 570 kg,614,614,Y
+C13,"Gross weight 1,044 kg",1044,1044,Y
+C14,"Gross weight 2,557 kg / Net weight 2,469 kg",2557,2557,Y
+C15,"Gross weight 1,312 kg / Net weight 1,270 kg",1312,1312,Y
+C16,"Gross weight 1,663 kg / Net weight 1,620 kg",1663,1663,Y
+C17,"Gross weight 1,342 kg / Net weight 1,201 kg",1342,1201,N
+C18,"Gross weight 2,187 kg / Net weight 2,146 kg",2187,2146,N
+C19,"Gross weight 1,642 kg / Net weight 1,578 kg",1642,1642,Y
+C20,"Total weight 2,910 lb",1320,2910,N
+C21,"Gross weight 2,180 kg / Net weight 2,125 kg",2180,2180,Y
+C22,Gross weight 472 kg,472,472,Y
+C23,"Gross weight 2,257 kg / Net weight 2,103 kg",2257,2257,Y
+C24,"Gross weight 1,234 kg / Net weight 1,158 kg",1234,1234,Y
+C25,"Gross weight 3,011 kg / Net weight 2,891 kg",3011,2891,N
+C26,Gross weight 428 kg,428,428,Y
+C27,"Gross weight 1,738 kg",1738,1738,Y
+C28,"Gross weight 1,425 kg",1425,1425,Y
+C29,"Gross weight 1,150 kg",1150,1150,Y
+C30,"Gross weight 1,910 kg / Net weight 1,833 kg",1910,1910,Y

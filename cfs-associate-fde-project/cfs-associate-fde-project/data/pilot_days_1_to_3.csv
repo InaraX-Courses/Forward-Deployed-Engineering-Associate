@@ -1,0 +1,4 @@
+day,shipments_received,went_straight_through,sent_to_a_clerk,completeness_decisions_overturned_by_a_clerk,declarations_rejected_by_customs_today
+1,32,22,10,2,1
+2,38,25,13,3,1
+3,36,24,12,5,2

@@ -1,0 +1,121 @@
+shipment_id,received_date,shipment_type,documents_complete_at_receipt,days_waiting_for_client_documents,days_in_clerk_queue,clerk_minutes_first_preparation,rejected_first_time,rejection_reason,days_rework_after_rejection,rework_minutes,days_customs_review,total_days_to_clearance,demurrage_usd,demurrage_paid_by
+D001,2026-09-09,Air,N,7,1,99,Y,Weight mismatch,4,52,3,15,0,
+D002,2026-10-22,Air,Y,0,3,71,N,,0,0,2,5,0,
+D003,2026-10-09,Sea container,N,5,3,94,Y,Missing certificate,3,82,1,12,315,Client
+D004,2026-11-02,Air,Y,0,2,71,N,,0,0,2,4,0,
+D005,2026-10-04,Sea container,N,6,2,89,Y,HS code mismatch,4,45,1,13,360,CFS
+D006,2026-09-13,Air,Y,0,2,67,N,,0,0,2,4,0,
+D007,2026-11-16,Air,Y,0,1,98,N,,0,0,2,3,0,
+D008,2026-11-19,Sea container,Y,0,1,104,N,,0,0,3,4,0,
+D009,2026-09-12,Sea container,N,6,2,111,N,,0,0,2,10,225,Client
+D010,2026-11-12,Sea container,N,4,2,64,N,,0,0,2,8,135,Client
+D011,2026-11-23,Sea container,N,4,1,101,Y,HS code mismatch,2,66,2,9,180,CFS
+D012,2026-10-13,Sea container,Y,0,3,82,Y,HS code mismatch,4,65,2,9,180,CFS
+D013,2026-09-19,Air,N,7,2,74,Y,Missing certificate,2,82,2,13,0,
+D014,2026-10-17,Sea container,Y,0,3,68,N,,0,0,2,5,0,
+D015,2026-11-12,Air,N,2,3,93,N,,0,0,2,7,0,
+D016,2026-09-24,Sea container,N,7,2,111,Y,HS code mismatch,4,73,2,15,450,CFS
+D017,2026-11-20,Sea container,Y,0,2,70,Y,Weight mismatch,4,77,2,8,135,CFS
+D018,2026-11-20,Sea container,N,1,2,73,N,,0,0,3,6,45,Client
+D019,2026-10-15,Air,Y,0,2,74,N,,0,0,3,5,0,
+D020,2026-10-07,Air,Y,0,2,84,N,,0,0,1,3,0,
+D021,2026-11-03,Sea container,Y,0,2,91,N,,0,0,2,4,0,
+D022,2026-10-27,Sea container,N,1,1,81,N,,0,0,1,3,0,
+D023,2026-09-22,Sea container,Y,0,2,112,N,,0,0,2,4,0,
+D024,2026-11-02,Air,Y,0,1,77,N,,0,0,1,2,0,
+D025,2026-10-25,Air,N,1,2,69,N,,0,0,3,6,0,
+D026,2026-11-17,Air,Y,0,2,70,Y,Weight mismatch,2,49,2,6,0,
+D027,2026-11-25,Sea container,Y,0,2,107,Y,HS code mismatch,3,89,3,8,135,CFS
+D028,2026-09-02,Air,N,7,1,113,Y,Missing certificate,2,77,2,12,0,
+D029,2026-10-15,Sea container,N,3,1,114,N,,0,0,2,6,45,Client
+D030,2026-10-14,Sea container,Y,0,1,109,N,,0,0,2,3,0,
+D031,2026-10-30,Air,N,3,1,83,N,,0,0,2,6,0,
+D032,2026-11-02,Air,N,1,2,76,Y,Value mismatch,3,87,1,7,0,
+D033,2026-11-27,Sea container,N,7,2,64,Y,HS code mismatch,3,78,2,14,405,CFS
+D034,2026-09-13,Sea container,N,1,2,107,N,,0,0,1,4,0,
+D035,2026-09-19,Sea container,Y,0,2,99,N,,0,0,2,4,0,
+D036,2026-09-06,Air,Y,0,2,111,N,,0,0,2,4,0,
+D037,2026-10-24,Air,Y,0,1,93,N,,0,0,2,3,0,
+D038,2026-09-25,Sea container,N,2,2,110,N,,0,0,2,6,45,Client
+D039,2026-09-07,Air,N,6,3,98,Y,Missing certificate,4,45,3,16,0,
+D040,2026-09-06,Sea container,Y,0,3,76,N,,0,0,1,4,0,
+D041,2026-09-25,Sea container,Y,0,2,73,Y,Weight mismatch,4,56,2,8,135,CFS
+D042,2026-09-20,Air,Y,0,1,90,N,,0,0,1,2,0,
+D043,2026-11-19,Sea container,Y,0,3,93,N,,0,0,1,4,0,
+D044,2026-11-27,Air,N,7,1,119,Y,Value mismatch,3,73,2,13,0,
+D045,2026-10-26,Sea container,Y,0,3,92,N,,0,0,2,5,0,
+D046,2026-10-28,Sea container,N,5,1,98,N,,0,0,3,9,180,Client
+D047,2026-11-03,Sea container,Y,0,1,82,N,,0,0,1,2,0,
+D048,2026-09-26,Air,Y,0,3,110,N,,0,0,2,5,0,
+D049,2026-10-26,Air,N,6,3,102,N,,0,0,1,10,0,
+D050,2026-09-12,Air,Y,0,2,103,N,,0,0,3,5,0,
+D051,2026-09-13,Air,Y,0,2,70,N,,0,0,1,3,0,
+D052,2026-11-10,Sea container,Y,0,1,109,N,,0,0,2,3,0,
+D053,2026-10-05,Air,N,3,2,66,N,,0,0,1,6,0,
+D054,2026-11-25,Air,Y,0,2,111,Y,Value mismatch,4,69,2,8,0,
+D055,2026-11-03,Sea container,N,3,1,61,N,,0,0,2,6,45,Client
+D056,2026-11-18,Air,N,5,3,102,N,,0,0,2,10,0,
+D057,2026-11-20,Air,Y,0,2,64,N,,0,0,3,5,0,
+D058,2026-11-04,Air,Y,0,1,78,N,,0,0,2,3,0,
+D059,2026-09-30,Sea container,Y,0,3,111,N,,0,0,2,5,0,
+D060,2026-10-05,Air,N,4,2,63,N,,0,0,1,7,0,
+D061,2026-11-12,Sea container,Y,0,2,92,N,,0,0,2,4,0,
+D062,2026-09-28,Sea container,N,3,1,101,Y,HS code mismatch,3,72,1,8,135,CFS
+D063,2026-11-04,Air,Y,0,1,120,N,,0,0,2,3,0,
+D064,2026-10-05,Sea container,Y,0,1,78,Y,Weight mismatch,2,74,2,5,0,
+D065,2026-09-23,Air,Y,0,1,112,Y,Value mismatch,3,76,2,6,0,
+D066,2026-09-10,Sea container,Y,0,3,81,N,,0,0,1,4,0,
+D067,2026-09-02,Air,Y,0,1,65,N,,0,0,2,3,0,
+D068,2026-09-18,Sea container,Y,0,1,72,Y,Value mismatch,4,56,1,6,45,CFS
+D069,2026-10-20,Air,Y,0,2,117,Y,Value mismatch,2,52,2,6,0,
+D070,2026-09-05,Sea container,Y,0,1,106,N,,0,0,3,4,0,
+D071,2026-09-02,Sea container,Y,0,2,109,Y,HS code mismatch,2,54,1,5,0,
+D072,2026-09-05,Sea container,Y,0,2,74,N,,0,0,2,4,0,
+D073,2026-11-02,Air,N,1,2,67,N,,0,0,3,6,0,
+D074,2026-10-13,Sea container,Y,0,1,95,N,,0,0,2,3,0,
+D075,2026-09-12,Sea container,N,1,1,63,N,,0,0,2,4,0,
+D076,2026-10-06,Sea container,N,5,1,103,Y,HS code mismatch,2,64,2,10,225,CFS
+D077,2026-11-03,Air,N,2,1,75,Y,Weight mismatch,2,46,2,7,0,
+D078,2026-10-20,Sea container,Y,0,1,67,N,,0,0,3,4,0,
+D079,2026-09-30,Sea container,Y,0,1,108,Y,Missing certificate,4,52,2,7,90,Client
+D080,2026-10-29,Sea container,Y,0,3,106,Y,Weight mismatch,4,81,2,9,180,CFS
+D081,2026-09-03,Sea container,Y,0,3,119,N,,0,0,3,6,45,Client
+D082,2026-11-04,Sea container,Y,0,1,79,N,,0,0,2,3,0,
+D083,2026-11-05,Air,Y,0,2,110,N,,0,0,2,4,0,
+D084,2026-09-20,Sea container,Y,0,3,79,N,,0,0,2,5,0,
+D085,2026-11-18,Air,Y,0,2,79,N,,0,0,2,4,0,
+D086,2026-11-02,Sea container,N,1,1,87,N,,0,0,2,4,0,
+D087,2026-10-18,Air,Y,0,1,77,N,,0,0,2,3,0,
+D088,2026-11-11,Air,N,7,2,94,N,,0,0,3,12,0,
+D089,2026-11-21,Air,N,1,1,71,N,,0,0,1,3,0,
+D090,2026-11-23,Sea container,Y,0,1,68,N,,0,0,2,3,0,
+D091,2026-10-23,Sea container,N,4,2,73,N,,0,0,2,8,135,Client
+D092,2026-10-27,Sea container,Y,0,2,62,N,,0,0,2,4,0,
+D093,2026-09-16,Sea container,N,1,2,103,N,,0,0,2,5,0,
+D094,2026-10-09,Sea container,N,4,1,102,N,,0,0,2,7,90,Client
+D095,2026-11-20,Sea container,N,5,3,114,N,,0,0,3,11,270,Client
+D096,2026-09-06,Sea container,Y,0,2,70,N,,0,0,3,5,0,
+D097,2026-11-12,Sea container,Y,0,2,103,Y,Weight mismatch,2,72,2,6,45,CFS
+D098,2026-10-10,Sea container,Y,0,1,86,N,,0,0,2,3,0,
+D099,2026-10-13,Air,Y,0,2,84,N,,0,0,3,5,0,
+D100,2026-09-20,Sea container,Y,0,2,63,N,,0,0,2,4,0,
+D101,2026-10-26,Sea container,N,5,2,117,Y,Value mismatch,2,47,1,10,225,CFS
+D102,2026-10-25,Sea container,N,1,3,97,Y,HS code mismatch,2,65,2,8,135,CFS
+D103,2026-11-19,Air,Y,0,1,64,N,,0,0,2,3,0,
+D104,2026-11-26,Sea container,N,6,3,110,N,,0,0,2,11,270,Client
+D105,2026-11-28,Sea container,Y,0,2,87,N,,0,0,2,4,0,
+D106,2026-09-15,Sea container,N,7,1,116,N,,0,0,2,10,225,Client
+D107,2026-09-18,Air,Y,0,2,73,N,,0,0,2,4,0,
+D108,2026-10-09,Sea container,N,7,3,108,Y,HS code mismatch,3,66,3,16,495,CFS
+D109,2026-09-03,Air,Y,0,3,105,N,,0,0,2,5,0,
+D110,2026-11-07,Sea container,Y,0,2,75,N,,0,0,3,5,0,
+D111,2026-09-02,Air,Y,0,2,89,Y,Value mismatch,2,69,2,6,0,
+D112,2026-09-26,Sea container,Y,0,2,63,N,,0,0,2,4,0,
+D113,2026-10-13,Air,Y,0,3,93,N,,0,0,2,5,0,
+D114,2026-11-14,Sea container,Y,0,1,91,N,,0,0,3,4,0,
+D115,2026-10-04,Sea container,N,2,3,116,Y,Weight mismatch,3,78,2,10,225,CFS
+D116,2026-10-07,Sea container,Y,0,1,98,N,,0,0,1,2,0,
+D117,2026-10-06,Sea container,N,4,1,108,Y,HS code mismatch,3,90,1,9,180,CFS
+D118,2026-11-14,Sea container,N,1,2,116,N,,0,0,3,6,45,Client
+D119,2026-11-04,Sea container,N,2,1,110,N,,0,0,1,4,0,
+D120,2026-09-09,Air,Y,0,1,92,N,,0,0,2,3,0,

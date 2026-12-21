@@ -1,0 +1,15 @@
+item,value,unit,note
+shipments_per_month,900,shipments,from ClearTrack
+words_in_per_shipment,2500,words,four documents on average
+tokens_in_per_shipment,3400,tokens,measured on English documents; Arabic and Chinese use more
+words_out_per_shipment,350,words,extracted fields and a short list of missing items
+tokens_out_per_shipment,470,tokens,measured
+small_model_price_in,1,USD per million tokens,illustrative
+small_model_price_out,5,USD per million tokens,illustrative
+large_model_price_in,5,USD per million tokens,illustrative
+large_model_price_out,25,USD per million tokens,illustrative
+share_sent_to_a_clerk,0.35,fraction,pilot assumption
+minutes_per_clerk_review,8,minutes,time-and-motion with Mariam
+clerk_cost_per_hour,10,USD,HR rate
+hosting_and_tools_per_month,250,USD,estimate from Tariq
+one_off_build_cost,24000,USD,"two engineers for six weeks, shown separately"

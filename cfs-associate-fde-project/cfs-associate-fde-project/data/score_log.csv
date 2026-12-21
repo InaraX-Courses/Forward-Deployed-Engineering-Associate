@@ -1,0 +1,5 @@
+week,what_changed,model_version,field_accuracy_percent
+1,"First run, no fixes",model-B v1,58
+2,Auto-rotate phone photos; convert pounds to kilograms,model-B v1,74
+3,Labelling guide (gross weight rule) added to the instructions,model-B v1,86
+4,Hard check on HS code against the current tariff list,model-B v1,91
